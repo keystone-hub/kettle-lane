@@ -1,0 +1,49 @@
+/* Only how parts stand next to each other. How a part looks comes from @kettle-lane/ui. */
+.search {
+  max-width: 28rem;
+}
+
+.tools {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: var(--space-4);
+}
+
+.tool {
+  display: grid;
+  gap: var(--space-8);
+}
+
+.tool-picture {
+  display: grid;
+  place-items: center;
+  height: 18rem;
+  padding: var(--space-8);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  color: var(--color-action);
+}
+
+.stack {
+  display: grid;
+  gap: var(--space-6);
+  justify-items: start;
+  align-content: start;
+}
+
+.stack > .kl-field,
+.stack > .kl-choices,
+.stack > .kl-summary {
+  width: 100%;
+}
+
+.answer {
+  display: grid;
+  gap: var(--space-2);
+}
+
+@media (min-width: 48rem) {
+  .tool {
+    grid-template-columns: 1fr 1fr;
+  }
+}

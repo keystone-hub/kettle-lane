@@ -1,0 +1,33 @@
+{
+  "name": "kettle-lane",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/ui",
+    "site"
+  ],
+  "engines": {
+    "node": ">=22.22.2"
+  },
+  "scripts": {
+    "tokens": "npm run tokens -w @kettle-lane/ui",
+    "dev": "npm run tokens && npm run dev -w site",
+    "storybook": "npm run tokens && npm run storybook -w @kettle-lane/ui",
+    "types": "tsc --noEmit",
+    "test": "npm run tokens && vitest run",
+    "check": "npm run types && npm run test",
+    "build": "npm run tokens && npm run build -w site && npm run build-storybook -w @kettle-lane/ui"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "axe-core": "^4.14.1",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

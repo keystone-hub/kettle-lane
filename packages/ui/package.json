@@ -1,0 +1,27 @@
+{
+  "name": "@kettle-lane/ui",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles.css": "./src/styles.css"
+  },
+  "scripts": {
+    "tokens": "node scripts/build-tokens.js",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build -o ../../dist/storybook"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "^11.1.0",
+    "@storybook/addon-docs": "^11.1.0",
+    "@storybook/react-vite": "^11.1.0",
+    "storybook": "^11.1.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/figtree": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
